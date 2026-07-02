@@ -1,0 +1,23 @@
+SalesCodeAI- Spot the Fake Photo
+
+For this assignment, I built a lightweight image classification model to distinguish between 
+a real photo and a photo of another screen (recaptured image). I chose MobileNetV3 Small with transfer 
+learning because it provides a good balance between accuracy and inference speed, making it suitable for mobile deployment.
+
+The dataset consisted of two classes: Real and Screen images. Before training, all images were resized 
+to 224×224 and normalized using ImageNet statistics. I also applied data augmentation during training to 
+improve the model's ability to generalize to different lighting conditions, camera angles, and screen types.
+
+On the validation set, the model achieved 95.35% accuracy, with a Precision of 91.67%, Recall of 100%,
+ F1-score of 95.65%, and ROC-AUC of 98.92%. The best decision threshold was found to be 0.50. The prediction 
+ script returns a probability between 0 and 1, where values closer to 0 indicate a real photo and values closer 
+ to 1 indicate a photo of a screen.
+
+The average inference latency measured during evaluation was approximately 30.10 ms per image on my laptop, which 
+is fast enough for near real-time use. Since the model can run directly on the user's device, the cost per image is 
+effectively $0 for on-device inference. If deployed on a cloud server, the cost would depend on the infrastructure used
+ but can remain very low when processing images in batches.
+
+Given more time, I would collect a larger and more diverse dataset, especially with different devices, display technologies, 
+reflections, and lighting conditions. I would also optimize the model further using quantization or mobile-specific optimizations
+ to reduce latency while maintaining accuracy.

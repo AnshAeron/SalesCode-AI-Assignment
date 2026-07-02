@@ -1,0 +1,25 @@
+SalesCode AI Evaluation
+============================================================
+
+Accuracy      : 0.9535
+Precision     : 0.9167
+Recall        : 1.0000
+F1 Score      : 0.9565
+ROC AUC       : 0.9892
+Best Threshold: 0.50
+Latency       : 30.10 ms/image
+
+Confusion Matrix
+[[19  2]
+ [ 0 22]]
+
+Classification Report
+
+              precision    recall  f1-score   support
+
+        real       1.00      0.90      0.95        21
+      screen       0.92      1.00      0.96        22
+
+    accuracy                           0.95        43
+   macro avg       0.96      0.95      0.95        43
+weighted avg       0.96      0.95      0.95        43
